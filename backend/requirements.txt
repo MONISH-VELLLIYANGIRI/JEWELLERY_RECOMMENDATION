@@ -1,0 +1,13 @@
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+transformers==4.35.0
+# Pick a torch version available for this Python environment; adjust if needed.
+torch==2.10.0
+sentence-transformers==2.2.2
+Pillow==10.1.0
+pydantic==1.10.9
+python-multipart==0.0.6
+aiofiles==23.1.0
+numpy==1.26.0
+opencv-python==4.9.0.77
+requests==2.31.0
