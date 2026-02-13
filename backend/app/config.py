@@ -1,5 +1,6 @@
 from pydantic_settings import BaseSettings
 from pathlib import Path
+from typing import Dict
 
 
 class Settings(BaseSettings):
@@ -8,9 +9,10 @@ class Settings(BaseSettings):
     IMAGE_DIR_NAME: str = "images"
     METADATA_FILENAME: str = "metadata.csv"
     TOP_K: int = 10
-    RANKING_WEIGHTS: dict = {
-        "intent_match": 0.4,
-        "occasion_score": 0.3,
+    RANKING_WEIGHTS: Dict[str, float] = {
+        "intent_match": 0.4,      # Increased (candidates already filtered)
+        "text_similarity": 0.2,   # Reduced (ranking only, not filtering)
+        "occasion_score": 0.1,
         "price_fit": 0.2,
         "popularity": 0.1,
     }
